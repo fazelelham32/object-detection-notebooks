@@ -7,7 +7,6 @@ soon...
 
 ## Useful links:
 
-Object Detection Inference on TF 2 and TF Hub [Github](https://github.com/tensorflow/hub/blob/master/examples/colab/tf2_object_detection.ipynb) | [Colab](https://colab.research.google.com/github/tensorflow/hub/blob/master/examples/colab/tf2_object_detection.ipynb#scrollTo=zl3qdtR1OvM_)
 
 [Object Detection with RetinaNet](https://keras.io/examples/vision/retinanet/)
 
